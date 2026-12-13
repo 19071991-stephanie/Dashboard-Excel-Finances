@@ -6,10 +6,10 @@
 <p align="justify">Para poder llevar adelante un mejor análisis de los gastos reportados por cada gerencia durante el período 2021 al período 2023, en el siguiente dashboard se presenta la evolución del gastos totales reportados en los procesos de compra y contrataciones contrastados con el análisis de la distribución porcentual de cada modalidad de tipo compra, en donde se puede identificar claramente dónde y cuándo se producen los incrementos y caídas permitiendo, de esta manera, determinar dónde se prescinde de mayor planificación o control previo.</p>
 
 <p align="center">
-  <img src="https://github.com/19071991-stephanie/Dashboards-Tableau-Public/blob/main/Tableau-Public-AI.png" alt="Analysis of the influence of AI on academic performance" width="500" />
+  <img src="https://github.com/19071991-stephanie/Dashboard-Excel-Finances/blob/main/Analisis_Datos_Finanzas_Imagen.png" alt="Report on procurement and contracting expenditures" width="500" />
 </p>
 
-View Dashboard on [Excel Finances](https://public.tableau.com/views/InfluenceofAIonstudentsacademicperformance/Influence_AI?:language=es-ES&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+View Dashboard on [Excel Finances](https://github.com/19071991-stephanie/Dashboard-Excel-Finances/blob/main/Analisis_Datos_Finanzas.xlsx)
 
 
 <h1 align="center">Hi 👋, I'm Estefanía</h1>
